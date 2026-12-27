@@ -1,0 +1,12 @@
+{
+  "tag_name": "v2.0",
+  "versionCode": 9,
+  "body": "Abacus 2.0\n\n新增预算日历、动态分配和固定日均。收入分类保留转账、红包和其他，旧账不变。账单可按日期导出，支持发送到微信和保存到手机。\n\n改进应用内更新。安装这版后，后续检查和下载会在连接失败时自动切换线路，并在安装前校验文件。\n\n1.5用户请直接覆盖安装，切勿先卸载。若旧版下载超时，可用手机浏览器打开备用下载页，或向开发者获取安装包。\nhttps://oyjy1221.github.io/abacus-android-releases/",
+  "assets": [
+    {
+      "name": "Abacus.apk",
+      "size": 3314508,
+      "digest": "sha256:349bb757ec34187d7ccb8e2acda755c386c95eb2e0ff0775c0019c8a13fc90aa"
+    }
+  ]
+}
